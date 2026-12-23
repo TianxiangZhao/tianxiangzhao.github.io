@@ -10,6 +10,11 @@ author_profile: true
 {% endif %}
 
 {% include base_path %}
+
+- Hanyang Wang, Zeyuan Liu, Zhengyu Chen, Jingqing Ruan, Chaoxu Pang, Zhongda Su, Wulin Xie, Zhizhao Zeng, Ke Zeng, **Tianxiang Zhao**. "DivOPD: Spread Wide, Look Close for Asynchronous On-Policy Distillation of Multi-turn Agents." **ICLR** 2027
+
+- Yuxiang Zhang, Ding Cao, Shuting Cui, Lei Wang, Weijieying Ren, **Tianxiang Zhao**. "Learning to Revise Reasoning with Segment-wise On-Policy Distillation." **ICLR** 2027
+  
 - Cai Yuchen, Ding Cao, Liang Lin, Chunxi Luo, Xin Xu, Kai Yang, Weijie Liu, Saiyong Yang, **Tianxiang Zhao**, Guangzhong Sun, Guiquan Liu, Junfeng Fang. "Learning to Foresee: Unveiling the Unlocking Efficiency of On-Policy Distillation." **Neurips** 2026
 
 - Fali Wang, Jihai Chen, Shuhua Yang, Runxue Bao, Zhiwei Zhang, **Tianxiang Zhao**, Hui Liu, Xianfeng Tang, Qi He, Suhang Wang "Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph." **Neurips** 2026
