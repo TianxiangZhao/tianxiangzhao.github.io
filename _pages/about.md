@@ -33,6 +33,7 @@ I am broadly interested in topics related to machine learning and cross-discipli
 - 2013 - 2017, Bachelor in Computer Science, Class of The Gifted Young, University of Science and Technology of China
 
 ## Recent News 
+* 12/2026: Two papers are accepted by ICLR-2027
 * 09/2026: Two papers are accepted by Neurips-2026
 * 08/2026: One paper, "Skin-R1: Clinical Knowledge-Guided Dermatological Diagnosis Using Vision-Language Models", is accepted by ECCV-2026
 * 05/2024: One paper, "Multi-source Unsupervised Domain Adaptation on Graphs with Transferability Modeling", is accepted by KDD-2024
